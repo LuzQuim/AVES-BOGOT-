@@ -1,0 +1,22 @@
+body {
+      padding-top: 70px;
+    }
+    .hero {
+      background-color: #b3e7ee8c;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .btn-custom {
+      background-color: #b75ef3b6;
+      color: white;
+      border: none;
+    }
+    .btn-custom:hover {
+      background-color: rgb(11 160 158);
+    }
+    .bg-primary {
+      background-color: rgb(11 160 158) !important;
+    }
+    .tarjetas{
+        margin-top: 30px !important;
+    }
